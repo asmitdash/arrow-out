@@ -1,0 +1,1 @@
+{"id":200,"w":5,"h":5,"arrows":[{"x":1,"y":0,"dir":"N"},{"x":0,"y":0,"dir":"W"},{"x":3,"y":1,"dir":"N"},{"x":2,"y":2,"dir":"W"},{"x":4,"y":4,"dir":"E"},{"x":0,"y":3,"dir":"S"},{"x":3,"y":3,"dir":"E"},{"x":3,"y":4,"dir":"S"},{"x":3,"y":0,"dir":"N"},{"x":1,"y":4,"dir":"W"}],"difficulty":"medium","arrowCount":10,"branchingAvg":4.67,"deadEndRatio":0}
